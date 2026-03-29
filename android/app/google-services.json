@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "286073793329",
+    "project_id": "fyp-signlang-27d48",
+    "storage_bucket": "fyp-signlang-27d48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286073793329:android:dcd8ed6f59bdd68ebf5e10",
+        "android_client_info": {
+          "package_name": "com.example.fyp_web_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADoORYc3cV6XwvKSKvNf7sxycrep4Kjrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
