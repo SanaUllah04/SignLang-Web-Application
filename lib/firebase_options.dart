@@ -3,6 +3,7 @@
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
 import 'package:flutter/foundation.dart'
     show defaultTargetPlatform, kIsWeb, TargetPlatform;
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 
 /// Default [FirebaseOptions] for use with your Firebase apps.
 ///
@@ -40,8 +41,8 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDD2hQn6Czxm0K3EJAP1UKWuwgDHieubdo',
+  static FirebaseOptions get web => FirebaseOptions(
+    apiKey: dotenv.env['FIREBASE_WEB_API_KEY'] ?? '',
     appId: '1:286073793329:web:5ec2ed96e28ef3cdbf5e10',
     messagingSenderId: '286073793329',
     projectId: 'fyp-signlang-27d48',
@@ -50,16 +51,16 @@ class DefaultFirebaseOptions {
     measurementId: 'G-6EQPMWV4KW',
   );
 
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyADoORYc3cV6XwvKSKvNf7sxycrep4Kjrk',
+  static FirebaseOptions get android => FirebaseOptions(
+    apiKey: dotenv.env['FIREBASE_ANDROID_API_KEY'] ?? '',
     appId: '1:286073793329:android:dcd8ed6f59bdd68ebf5e10',
     messagingSenderId: '286073793329',
     projectId: 'fyp-signlang-27d48',
     storageBucket: 'fyp-signlang-27d48.firebasestorage.app',
   );
 
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBjxb6Kel1Kld5iZlriXZB7Kp0j35xCbiU',
+  static FirebaseOptions get ios => FirebaseOptions(
+    apiKey: dotenv.env['FIREBASE_IOS_API_KEY'] ?? '',
     appId: '1:286073793329:ios:d82343adc23c3ad4bf5e10',
     messagingSenderId: '286073793329',
     projectId: 'fyp-signlang-27d48',
@@ -67,8 +68,8 @@ class DefaultFirebaseOptions {
     iosBundleId: 'com.example.fypWebApp',
   );
 
-  static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBjxb6Kel1Kld5iZlriXZB7Kp0j35xCbiU',
+  static FirebaseOptions get macos => FirebaseOptions(
+    apiKey: dotenv.env['FIREBASE_MACOS_API_KEY'] ?? '',
     appId: '1:286073793329:ios:d82343adc23c3ad4bf5e10',
     messagingSenderId: '286073793329',
     projectId: 'fyp-signlang-27d48',
@@ -76,8 +77,8 @@ class DefaultFirebaseOptions {
     iosBundleId: 'com.example.fypWebApp',
   );
 
-  static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDD2hQn6Czxm0K3EJAP1UKWuwgDHieubdo',
+  static FirebaseOptions get windows => FirebaseOptions(
+    apiKey: dotenv.env['FIREBASE_WINDOWS_API_KEY'] ?? '',
     appId: '1:286073793329:web:015e87416b58ad77bf5e10',
     messagingSenderId: '286073793329',
     projectId: 'fyp-signlang-27d48',
